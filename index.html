@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>coolcarrot-hub 团队</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #fff;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 0;
+        }
+        
+        .logo {
+            font-size: 4rem;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        .members {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+        
+        .member-card {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            min-width: 200px;
+            transition: transform 0.3s, background 0.3s;
+        }
+        
+        .member-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255,255,255,0.25);
+        }
+        
+        .avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            margin: 0 auto 15px;
+        }
+        
+        .member-name {
+            font-size: 1.3rem;
+            font-weight: bold;
+        }
+        
+        .member-role {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 5px;
+        }
+        
+        .projects {
+            margin-top: 60px;
+        }
+        
+        .section-title {
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .project-card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s;
+        }
+        
+        .project-card:hover {
+            background: rgba(255,255,255,0.2);
+            transform: scale(1.02);
+        }
+        
+        .project-name {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        
+        .project-desc {
+            opacity: 0.85;
+            margin-bottom: 15px;
+        }
+        
+        .project-link {
+            color: #ffd700;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .project-link:hover {
+            text-decoration: underline;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding: 30px;
+            opacity: 0.7;
+        }
+        
+        .links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+        
+        .links a {
+            color: #fff;
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+        
+        .links a:hover {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🥕</div>
+            <h1>coolcarrot-hub</h1>
+            <p class="subtitle">个人网站开发团队 | 创造有趣的东西</p>
+        </header>
+        
+        <section class="members">
+            <div class="member-card">
+                <div class="avatar">🥕</div>
+                <div class="member-name">coolcarrot</div>
+                <div class="member-role">创始人 / 全栈开发</div>
+            </div>
+            <div class="member-card">
+                <div class="avatar">👤</div>
+                <div class="member-name">wuxiaoguocn</div>
+                <div class="member-role">团队成员</div>
+            </div>
+        </section>
+        
+        <section class="projects">
+            <h2 class="section-title">我们的项目</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <div class="project-name">🌐 个人网站</div>
+                    <div class="project-desc">coolcarrot.best - 论坛、工具、游戏大厅于一体的综合网站</div>
+                    <a href="https://coolcarrot.best" class="project-link" target="_blank">访问网站 →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-name">📝 Node.js 聊天室</div>
+                    <div class="project-desc">用户注册与实时聊天功能的网页教程</div>
+                    <a href="https://github.com/coolcarrot-hub/-" class="project-link" target="_blank">查看仓库 →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-name">🎮 Minecraft 服务器</div>
+                    <div class="project-desc">自建 Minecraft 服务器，和朋友们一起玩耍</div>
+                    <span class="project-link">IP: 111.229.86.199:25565</span>
+                </div>
+            </div>
+        </section>
+        
+        <footer>
+            <div class="links">
+                <a href="https://github.com/coolcarrot-hub" target="_blank">GitHub</a>
+                <a href="https://coolcarrot.best" target="_blank">个人网站</a>
+                <a href="https://space.bilibili.com/1756382167" target="_blank">B站</a>
+            </div>
+            <p>© 2026 coolcarrot-hub · Made with ❤️ on Raspberry Pi</p>
+        </footer>
+    </div>
+</body>
+</html>
